@@ -1,0 +1,4 @@
+Series length: 1000
+Gaps total: 281
+Percentage missing: 28.10%
+ACF MSE: 0.007059
